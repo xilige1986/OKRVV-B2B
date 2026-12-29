@@ -7,7 +7,7 @@
 **面向中国供应商与海外买家的免费全球 B2B 跨境贸易服务平台。**
 
 <p align="center">
-  <a href="https://www.okrvv.com/member/badge.php?action=rsupplier"><img src="assets/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" /></a>
+  <a href="https://www.okrvv.com/company/"><img src="assets/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" /></a>
 </p>
 
 [访问 okrvv.com](https://www.okrvv.com) · [English](README.md) · [关于我们](https://www.okrvv.com/about/index.html) · [会员等级](https://www.okrvv.com/member/grade.php) · [产品目录](https://www.okrvv.com/products/) · [供应商名录](https://www.okrvv.com/company/) · [展会](https://www.okrvv.com/exhibit/) · [帮助中心](https://www.okrvv.com/help/) · [联系我们](https://www.okrvv.com/about/contact.html)
@@ -110,7 +110,7 @@ OKRVV B2B 不只是产品目录，而是一套相互连通的贸易生态：
 **静态徽章（HTML）** —— 挂在自己官网并链回 OKRVV B2B：
 
 ```html
-<a href="https://www.okrvv.com" target="_blank" rel="noopener">
+<a href="https://www.okrvv.com/company/" target="_blank" rel="noopener">
   <img src="https://www.okrvv.com/static/image/badge/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" border="0" />
 </a>
 ```
@@ -121,10 +121,10 @@ OKRVV B2B 不只是产品目录，而是一套相互连通的贸易生态：
 [![OKRVV Recommended Supplier](https://www.okrvv.com/static/image/badge/okrvv-recommended-supplier-badge.svg)](https://www.okrvv.com)
 ```
 
-**带验证状态的供应商徽章** —— 在会员中心填写公司官网后，从[优选供应商徽章页](https://www.okrvv.com/member/badge.php?action=rsupplier)复制专属挂载代码（含 token），验证通过后徽章由灰变彩：
+**带验证状态的供应商徽章** —— 登录后在会员中心填写公司官网，并从徽章中心复制专属挂载代码（含 token），验证通过后徽章由灰变彩：
 
 ```html
-<a href="https://www.okrvv.com" target="_blank" rel="noopener">
+<a href="https://www.okrvv.com/company/" target="_blank" rel="noopener">
   <img src="https://www.okrvv.com/api/badge.php?token=YOUR_TOKEN" alt="OKRVV Recommended Supplier" height="64" border="0" />
 </a>
 ```

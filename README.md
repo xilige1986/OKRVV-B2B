@@ -7,7 +7,7 @@
 **A free global B2B cross-border trade platform connecting Chinese suppliers with overseas buyers.**
 
 <p align="center">
-  <a href="https://www.okrvv.com/member/badge.php?action=rsupplier"><img src="assets/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" /></a>
+  <a href="https://www.okrvv.com/company/"><img src="assets/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" /></a>
 </p>
 
 [Visit okrvv.com](https://www.okrvv.com) · [中文版](README.zh-CN.md) · [About Us](https://www.okrvv.com/about/index.html) · [Membership Plans](https://www.okrvv.com/member/grade.php) · [Products](https://www.okrvv.com/products/) · [Suppliers](https://www.okrvv.com/company/) · [Exhibitions](https://www.okrvv.com/exhibit/) · [Help Center](https://www.okrvv.com/help/) · [Contact Us](https://www.okrvv.com/about/contact.html)
@@ -110,7 +110,7 @@ Two official color variants are included in [`assets/`](assets/):
 **Static badge (HTML)** — link back to OKRVV B2B from your site:
 
 ```html
-<a href="https://www.okrvv.com" target="_blank" rel="noopener">
+<a href="https://www.okrvv.com/company/" target="_blank" rel="noopener">
   <img src="https://www.okrvv.com/static/image/badge/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" border="0" />
 </a>
 ```
@@ -121,10 +121,10 @@ Two official color variants are included in [`assets/`](assets/):
 [![OKRVV Recommended Supplier](https://www.okrvv.com/static/image/badge/okrvv-recommended-supplier-badge.svg)](https://www.okrvv.com)
 ```
 
-**Verified supplier badge** — after setting your company homepage and copying your personalized code from the [Badge Center](https://www.okrvv.com/member/badge.php?action=rsupplier), use the token-based image so it turns from grey to color once verified:
+**Verified supplier badge** — after signing in, setting your company homepage, and copying your personalized code from the Badge Center in the member area, use the token-based image so it turns from grey to color once verified:
 
 ```html
-<a href="https://www.okrvv.com" target="_blank" rel="noopener">
+<a href="https://www.okrvv.com/company/" target="_blank" rel="noopener">
   <img src="https://www.okrvv.com/api/badge.php?token=YOUR_TOKEN" alt="OKRVV Recommended Supplier" height="64" border="0" />
 </a>
 ```
