@@ -7,7 +7,7 @@
 **A free global B2B cross-border trade platform connecting Chinese suppliers with overseas buyers.**
 
 <p align="center">
-  <a href="https://www.okrvv.com"><img src="assets/dirarc-recommend-light.svg" alt="Recommended on DirArc" /></a>
+  <a href="https://www.okrvv.com/member/badge.php?action=rsupplier"><img src="assets/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" /></a>
 </p>
 
 [Visit okrvv.com](https://www.okrvv.com) · [中文版](README.zh-CN.md) · [About Us](https://www.okrvv.com/about/index.html) · [Membership Plans](https://www.okrvv.com/member/grade.php) · [Products](https://www.okrvv.com/products/) · [Suppliers](https://www.okrvv.com/company/) · [Exhibitions](https://www.okrvv.com/exhibit/) · [Help Center](https://www.okrvv.com/help/) · [Contact Us](https://www.okrvv.com/about/contact.html)
@@ -96,13 +96,40 @@ OKRVV B2B is more than a product catalogue — it is a connected trade ecosystem
 
 ## Badges & assets
 
-OKRVV B2B is recommended by [DirArc](https://dirarc.com?ref=badge), and the official DirArc recommendation badge is included in [`assets/`](assets/) as a source for the badge shown in the platform's partner area.
+### OKRVV Recommended Supplier badge
+
+Suppliers who place the OKRVV badge code on their own official website and pass verification receive the **OKRVV Recommended Supplier** badge on their supplier profile, storefront, and product listings. There is no membership or qualification prerequisite — the badge is free to apply for.
+
+Two official color variants are included in [`assets/`](assets/):
+
+| Variant | Preview | File |
+| --- | --- | --- |
+| Light (for light backgrounds) | ![OKRVV Recommended Supplier (light)](assets/okrvv-recommended-supplier-badge.svg) | `okrvv-recommended-supplier-badge.svg` |
+| Dark (for dark backgrounds) | ![OKRVV Recommended Supplier (dark)](assets/okrvv-recommended-supplier-badge-dark.svg) | `okrvv-recommended-supplier-badge-dark.svg` |
+
+**Static badge (HTML)** — link back to OKRVV B2B from your site:
 
 ```html
-<a href="https://dirarc.com?ref=badge">
-  <img src="https://dirarc.com/badge/dirarc-recommend-light.svg" alt="Recommended on DirArc" width="180" />
+<a href="https://www.okrvv.com" target="_blank" rel="noopener">
+  <img src="https://www.okrvv.com/static/image/badge/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" border="0" />
 </a>
 ```
+
+**Static badge (Markdown):**
+
+```markdown
+[![OKRVV Recommended Supplier](https://www.okrvv.com/static/image/badge/okrvv-recommended-supplier-badge.svg)](https://www.okrvv.com)
+```
+
+**Verified supplier badge** — after setting your company homepage and copying your personalized code from the [Badge Center](https://www.okrvv.com/member/badge.php?action=rsupplier), use the token-based image so it turns from grey to color once verified:
+
+```html
+<a href="https://www.okrvv.com" target="_blank" rel="noopener">
+  <img src="https://www.okrvv.com/api/badge.php?token=YOUR_TOKEN" alt="OKRVV Recommended Supplier" height="64" border="0" />
+</a>
+```
+
+Append `&t=dark` for the dark variant of the verified badge.
 
 The OKRVV B2B logo (`assets/okrvv-logo.png`) is from the official site for documentation use; please refer to the [Copyright page](https://www.okrvv.com/about/copyright.html) before reusing brand assets commercially.
 

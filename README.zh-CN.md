@@ -7,7 +7,7 @@
 **面向中国供应商与海外买家的免费全球 B2B 跨境贸易服务平台。**
 
 <p align="center">
-  <a href="https://www.okrvv.com"><img src="assets/dirarc-recommend-light.svg" alt="Recommended on DirArc" /></a>
+  <a href="https://www.okrvv.com/member/badge.php?action=rsupplier"><img src="assets/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" /></a>
 </p>
 
 [访问 okrvv.com](https://www.okrvv.com) · [English](README.md) · [关于我们](https://www.okrvv.com/about/index.html) · [会员等级](https://www.okrvv.com/member/grade.php) · [产品目录](https://www.okrvv.com/products/) · [供应商名录](https://www.okrvv.com/company/) · [展会](https://www.okrvv.com/exhibit/) · [帮助中心](https://www.okrvv.com/help/) · [联系我们](https://www.okrvv.com/about/contact.html)
@@ -96,13 +96,40 @@ OKRVV B2B 不只是产品目录，而是一套相互连通的贸易生态：
 
 ## 徽章与素材
 
-OKRVV B2B 由 [DirArc](https://dirarc.com?ref=badge) 推荐，官网合作区域展示的 DirArc 官方推荐徽章已保存在 [`assets/`](assets/)，可直接引用：
+### OKRVV 优选供应商徽章（Recommended Supplier）
+
+供应商将本站发放的徽章代码挂到自己官网并通过验证后，即可在供应商档案、商铺与产品展示位获得 **OKRVV Recommended Supplier（优选供应商）** 徽章。该徽章**无任何前置门槛**，无需付费会员或额外资质，免费申请即得。
+
+[`assets/`](assets/) 内收录官方浅色与深色两版徽章：
+
+| 样式 | 预览 | 文件 |
+| --- | --- | --- |
+| 浅色（适合浅色背景） | ![OKRVV 优选供应商徽章（浅色）](assets/okrvv-recommended-supplier-badge.svg) | `okrvv-recommended-supplier-badge.svg` |
+| 深色（适合深色背景） | ![OKRVV 优选供应商徽章（深色）](assets/okrvv-recommended-supplier-badge-dark.svg) | `okrvv-recommended-supplier-badge-dark.svg` |
+
+**静态徽章（HTML）** —— 挂在自己官网并链回 OKRVV B2B：
 
 ```html
-<a href="https://dirarc.com?ref=badge">
-  <img src="https://dirarc.com/badge/dirarc-recommend-light.svg" alt="Recommended on DirArc" width="180" />
+<a href="https://www.okrvv.com" target="_blank" rel="noopener">
+  <img src="https://www.okrvv.com/static/image/badge/okrvv-recommended-supplier-badge.svg" alt="OKRVV Recommended Supplier" height="64" border="0" />
 </a>
 ```
+
+**静态徽章（Markdown）：**
+
+```markdown
+[![OKRVV Recommended Supplier](https://www.okrvv.com/static/image/badge/okrvv-recommended-supplier-badge.svg)](https://www.okrvv.com)
+```
+
+**带验证状态的供应商徽章** —— 在会员中心填写公司官网后，从[优选供应商徽章页](https://www.okrvv.com/member/badge.php?action=rsupplier)复制专属挂载代码（含 token），验证通过后徽章由灰变彩：
+
+```html
+<a href="https://www.okrvv.com" target="_blank" rel="noopener">
+  <img src="https://www.okrvv.com/api/badge.php?token=YOUR_TOKEN" alt="OKRVV Recommended Supplier" height="64" border="0" />
+</a>
+```
+
+深色版在 token 后追加 `&t=dark` 即可。
 
 `assets/okrvv-logo.png` 取自官网，供文档展示使用；商业场景复用品牌素材前请参阅[版权说明](https://www.okrvv.com/about/copyright.html)。
 
